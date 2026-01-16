@@ -1,0 +1,12 @@
+body{
+    text-align: center;
+}
+
+input{
+    text-align: center;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+}
